@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MenuSpmbController">
+    <top>
+        <Pane prefHeight="155.0" prefWidth="1280.0" styleClass="header" stylesheets="@../style/style.css" BorderPane.alignment="CENTER">
+            <children>
+                <Label layoutX="502.0" layoutY="47.0" styleClass="title" stylesheets="@../style/style.css" text="SPMB Online" />
+            </children>
+        </Pane>
+    </top>
+    <center>
+        <HBox alignment="CENTER" prefHeight="554.0" prefWidth="1280.0" spacing="15.0" BorderPane.alignment="CENTER">
+            <children>
+                <Button fx:id="btnOpenFormSiswa" mnemonicParsing="false" prefHeight="120.0" prefWidth="180.0" stylesheets="@../style/style.css" text="SPMB Online" />
+                <Button fx:id="btnOpenLoginCalonSiswa" mnemonicParsing="false" prefHeight="120.0" prefWidth="180.0" stylesheets="@../style/style.css" text="Login Calon Siswa" />
+            </children>
+        </HBox>
+    </center>
+    <bottom>
+        <Pane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+            <children>
+                <Button layoutX="72.0" layoutY="88.0" fx:id="btnKembali" mnemonicParsing="false" styleClass="button-keluar" stylesheets="@../style/style.css" text="Kembali" />
+            </children>
+        </Pane>
+    </bottom>
+</BorderPane>

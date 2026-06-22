@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<AnchorPane prefHeight="800.0" prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="controller.TambahJadwalController"
+    style="-fx-background-color:#F5F9FF;">
+    <VBox spacing="20"
+          AnchorPane.topAnchor="30"
+          AnchorPane.leftAnchor="250"
+          AnchorPane.rightAnchor="250">
+        <Label text="Tambah Jadwal Pelajaran"
+               style="-fx-font-size:28px;
+                      -fx-font-weight:bold;
+                      -fx-text-fill:#1565C0;" />
+        <GridPane hgap="15" vgap="15">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="180"/>
+                <ColumnConstraints prefWidth="400"/>
+            </columnConstraints>
+            <Label text="Mata Pelajaran :" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtMapel"
+                       promptText="Contoh: Matematika"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="0"/>
+            <Label text="Guru :" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtGuru"
+                       promptText="Nama Guru"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="1"/>
+            <Label text="Hari :" GridPane.rowIndex="2"/>
+            <ComboBox fx:id="cmbHari"
+                      prefWidth="250"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="2"/>
+            <Label text="Jam Mulai :" GridPane.rowIndex="3"/>
+            <TextField fx:id="txtJamMulai"
+                       promptText="07:00:00"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="3"/>
+            <Label text="Jam Selesai :" GridPane.rowIndex="4"/>
+            <TextField fx:id="txtJamSelesai"
+                       promptText="08:30:00"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="4"/>
+            <Label text="Ruangan :" GridPane.rowIndex="5"/>
+        </GridPane>
+        <HBox spacing="15">
+            <Button fx:id="btnSimpan"
+                    text="Simpan"
+                    prefWidth="150"
+                    style="-fx-background-color:#1565C0;
+                           -fx-text-fill:white;
+                           -fx-font-weight:bold;" />
+            <Button fx:id="btnKembali"
+                    text="Kembali"
+                    prefWidth="150"
+                    style="-fx-background-color:red;
+                           -fx-text-fill:white;
+                           -fx-font-weight:bold;" />
+        </HBox>
+    </VBox>
+</AnchorPane>

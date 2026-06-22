@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="15"
+      alignment="CENTER"
+      prefWidth="600"
+      prefHeight="500"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.DetailJadwalController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Detail Jadwal Pelajaran"
+           style="-fx-font-size:24px; -fx-font-weight:bold;"/>
+    <GridPane hgap="10" vgap="10">
+        <Label text="Mata Pelajaran:" GridPane.rowIndex="0"/>
+        <TextField fx:id="txtMapel"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+        <Label text="Guru:" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtGuru"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+        <Label text="Hari:" GridPane.rowIndex="2"/>
+        <TextField fx:id="txtHari"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+        <Label text="Jam Mulai:" GridPane.rowIndex="3"/>
+        <TextField fx:id="txtJamMulai"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="3"/>
+        <Label text="Jam Selesai:" GridPane.rowIndex="4"/>
+        <TextField fx:id="txtJamSelesai"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="4"/>
+    </GridPane>
+    <Button fx:id="btnKembali"
+            text="Kembali"
+            prefWidth="120"/>
+</VBox>

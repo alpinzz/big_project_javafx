@@ -1,0 +1,61 @@
+.header {
+  -fx-font-size: 40px;
+  -fx-background-color: #4382df;
+  -fx-font-weight: bold;
+}
+
+.title {
+  -fx-text-fill: white;
+}
+
+.button {
+  -fx-cursor: hand;
+  -fx-font-size: 14px;
+  -fx-font-weight: bold;
+  -fx-background-color: #4382df;
+  -fx-text-fill: white;
+}
+
+.label_field {
+  -fx-font-size: 14px;
+  -fx-text-fill: #bfc6c4;
+}
+
+.text_field {
+  -fx-border-radius: 8px;
+  -fx-font-size: 14px;
+}
+
+.button-dashboard {
+  -fx-cursor: hand;
+  -fx-font-size: 14px;
+  -fx-font-weight: bold;
+  -fx-background-color: #4382df;
+  -fx-text-fill: white;
+}
+
+.button-dashboard:hover {
+  -fx-background-color: #143669;
+}
+
+.button-keluar {
+  -fx-background-color: red;
+  -fx-cursor: hand;
+  -fx-text-fill: #e2e8f0;
+  -fx-font-weight: bold;
+  -fx-background-radius: 10;
+}
+
+.menu-role {
+  -fx-pref-height: 42;
+  -fx-pref-width: 350;
+  -fx-background-color: white;
+  -fx-border-color: #cbd5e1;
+  -fx-border-radius: 10;
+  -fx-background-radius: 10;
+  -fx-font-size: 13px;
+}
+
+/* .button-keluar:hover {
+  -fx-background-color: red;
+} */

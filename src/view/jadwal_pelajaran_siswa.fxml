@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane prefHeight="800.0"
+            prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.JadwalSiswaController"
+            style="-fx-background-color:#F5F9FF;">
+    <top>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="20" left="20" right="20" bottom="20"/>
+            </padding>
+            <HBox spacing="15">
+                <Button fx:id="btnKembali"
+                        text="Kembali"
+                        prefWidth="120"
+                        style="-fx-background-color:red;
+                               -fx-text-fill:white;
+                               -fx-cursor: hand;
+                               -fx-font-weight:bold;" />
+                <Label text="Jadwal Pelajaran"
+                       style="-fx-font-size:28px;
+                              -fx-font-weight:bold;
+                              -fx-text-fill:#1565C0;" />
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <TableView fx:id="tableJadwal">
+            <columns>
+                <TableColumn fx:id="colMapel"
+                             text="Mata Pelajaran"
+                             prefWidth="280"/>
+                <TableColumn fx:id="colGuru"
+                             text="Guru"
+                             prefWidth="250"/>
+                <TableColumn fx:id="colHari"
+                             text="Hari"
+                             prefWidth="180"/>
+                <TableColumn fx:id="colJamMulai"
+                             text="Jam Mulai"
+                             prefWidth="150"/>
+                <TableColumn fx:id="colJamSelesai"
+                             text="Jam Selesai"
+                             prefWidth="150"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

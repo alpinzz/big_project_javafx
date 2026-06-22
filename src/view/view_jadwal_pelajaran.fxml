@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane prefHeight="800.0" prefWidth="1280.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.ViewJadwalController"
+            style="-fx-background-color:#F5F9FF;">
+    <top>
+        <VBox>
+            <padding>
+                <Insets top="20" />
+            </padding>
+            <Label text="Data Jadwal Pelajaran"
+                   style="-fx-font-size:28px;
+                          -fx-font-weight:bold;
+                          -fx-text-fill:#1565C0;" />
+            <HBox spacing="10">
+                <Button fx:id="btnKembali"
+                        text="Kembali"
+                        prefWidth="120"
+                        style="-fx-background-color:#1565C0;
+                               -fx-text-fill:white;" />
+                <Button fx:id="btnTambah"
+                        text="➕ Tambah"
+                        prefWidth="120"
+                        style="-fx-background-color:#1565C0;
+                               -fx-text-fill:white;" />
+                <Button fx:id="btnEdit"
+                        text="✏️ Edit"
+                        prefWidth="120"
+                        style="-fx-background-color:#FF9800;
+                               -fx-text-fill:white;" />
+                <Button fx:id="btnLihat"
+                        text="👁️ Lihat"
+                        prefWidth="120"
+                        style="-fx-background-color:#4CAF50;
+                               -fx-text-fill:white;" />
+                <Button fx:id="btnHapus"
+                        text="🗑️ Hapus"
+                        prefWidth="120"
+                        style="-fx-background-color:#F44336;
+                               -fx-text-fill:white;" />
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <TableView fx:id="tableJadwal">
+            <columns>
+                <TableColumn fx:id="colId"
+                             text="ID"
+                             prefWidth="60"/>
+                <TableColumn fx:id="colMapel"
+                             text="Mata Pelajaran"
+                             prefWidth="220"/>
+                <TableColumn fx:id="colGuru"
+                             text="Guru"
+                             prefWidth="220"/>
+                <TableColumn fx:id="colHari"
+                             text="Hari"
+                             prefWidth="120"/>
+                <TableColumn fx:id="colJamMulai"
+                             text="Jam Mulai"
+                             prefWidth="120"/>
+                <TableColumn fx:id="colJamSelesai"
+                             text="Jam Selesai"
+                             prefWidth="120"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

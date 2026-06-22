@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.ViewAbsensiController"
+      spacing="15"
+      alignment="TOP_CENTER"
+      style="-fx-background-color:#F5F9FF;">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <HBox spacing="15">
+        <Button fx:id="btnKembali"
+                        text="Kembali"
+                        prefWidth="150"
+                        style="-fx-background-color:red;
+                               -fx-text-fill:white;" />
+        <Label text="📋 Data Absensi Siswa"
+           style="-fx-font-size:24px;
+                  -fx-font-weight:bold;
+                  -fx-text-fill:#1565C0;" />
+    </HBox>
+    <TableView fx:id="tableAbsensi"
+               prefHeight="500"
+               prefWidth="900">
+        <columns>
+            <TableColumn fx:id="colNama"
+                         text="Nama Siswa"
+                         prefWidth="250"/>
+            <TableColumn fx:id="colStatus"
+                         text="Status"
+                         prefWidth="150"/>
+            <TableColumn fx:id="colTanggal"
+                         text="Tanggal"
+                         prefWidth="200"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10"
+          alignment="CENTER">
+        <Button 
+                text="🗑 Hapus"
+                onAction="#hapusAbsensi"
+                prefWidth="120"
+                style="-fx-background-color:#E53935;
+                       -fx-text-fill:white;
+                       -fx-font-weight:bold;" />
+    </HBox>
+</VBox>
