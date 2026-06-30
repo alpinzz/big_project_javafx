@@ -5,10 +5,12 @@
       fx:controller="controller.DashboardSiswaController"
       alignment="CENTER"
       spacing="15" prefWidth="600.0" prefHeight="600.0">
-        <Label text="SISTEM ABSENSI SD"
+    <Label text="DASHBOARD SISWA"
            style="-fx-font-size:20px; -fx-font-weight:bold;"/>
-        <Button text="Absensi Siswa"
+    <Button text="Absensi Siswa"
             fx:id="btnOpenAbsensi"/>
-        <Button text="Logout" fx:id="btnLogout"
+    <Button text="Ganti Password"
+            fx:id="btnGantiPassword"/>
+    <Button text="Logout" fx:id="btnLogout"
             />
 </VBox>

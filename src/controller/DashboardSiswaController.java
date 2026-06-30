@@ -8,16 +8,21 @@ import util.Session;
 public class DashboardSiswaController {
 
     @FXML
-    private Button btnOpenAbsensi, btnLogout;
+    private Button btnOpenAbsensi, btnGantiPassword, btnLogout;
 
     @FXML
     private void initialize() {
         btnOpenAbsensi.setOnAction(e -> bukaAbsensi());
         btnLogout.setOnAction(e -> logout());
+        btnGantiPassword.setOnAction(e -> bukaGantiPassword());
     }
 
     private void bukaAbsensi() {
         Navigator.switchScene(btnOpenAbsensi, "/view/absensi.fxml");
+    }
+
+    private void bukaGantiPassword() {
+        Navigator.switchScene(btnGantiPassword, "/view/ganti_password.fxml");
     }
 
     private void logout() {

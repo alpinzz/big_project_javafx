@@ -7,6 +7,7 @@
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TextField?>
 <BorderPane prefHeight="800.0"
             prefWidth="1280.0"
             xmlns="http://javafx.com/javafx/21"
@@ -18,18 +19,28 @@
             <padding>
                 <Insets top="20" left="20" right="20" bottom="20"/>
             </padding>
-            <HBox spacing="15">
+            <HBox spacing="15" alignment="CENTER_LEFT">
                 <Button fx:id="btnKembali"
-                        text="Kembali"
-                        prefWidth="120"
-                        style="-fx-background-color:red;
-                               -fx-text-fill:white;
-                               -fx-cursor: hand;
-                               -fx-font-weight:bold;" />
+                text="Kembali"
+                prefWidth="120"
+                style="-fx-background-color:red;
+                       -fx-text-fill:white;
+                       -fx-cursor: hand;
+                       -fx-font-weight:bold;" />
                 <Label text="Jadwal Pelajaran"
-                       style="-fx-font-size:28px;
-                              -fx-font-weight:bold;
-                              -fx-text-fill:#1565C0;" />
+               style="-fx-font-size:28px;
+                      -fx-font-weight:bold;
+                      -fx-text-fill:#1565C0;" />
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Cari Mata Pelajaran :"
+               style="-fx-font-size:14px;
+                      -fx-font-weight:bold;" />
+                <TextField fx:id="txtCariMapel"
+                   promptText="Contoh: Matematika"
+                   prefWidth="350"
+                   style="-fx-background-radius:10;
+                          -fx-border-radius:10;" />
             </HBox>
         </VBox>
     </top>

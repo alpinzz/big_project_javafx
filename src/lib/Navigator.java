@@ -14,7 +14,6 @@ public class Navigator {
 
             Stage stage = (Stage) source.getScene().getWindow();
             stage.setScene(scene);
-            stage.setMaximized(true);
 
             stage.show();
         } catch (Exception e) {
